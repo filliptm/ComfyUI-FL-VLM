@@ -5,6 +5,8 @@ Vision-language model nodes for ComfyUI powered by Qwen3-VL. Run image and image
 [![Qwen3-VL](https://img.shields.io/badge/Qwen3--VL-Original%20Repo-blue?style=for-the-badge&logo=github&logoColor=white)](https://github.com/QwenLM/Qwen3-VL)
 [![Patreon](https://img.shields.io/badge/Patreon-Support%20Me-F96854?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/Machinedelusions)
 
+![Workflow Preview](assets/workflow_preview.png)
+
 ## Features
 
 - **Qwen3-VL Backend** - 2B / 4B / 8B / 32B / 30B-A3B Instruct variants, plus any custom Hugging Face model ID

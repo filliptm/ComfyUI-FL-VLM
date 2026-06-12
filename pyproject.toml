@@ -1,7 +1,7 @@
 [project]
 name = "ComfyUI-FL-VLM"
 description = "Fill Labs VLM nodes for ComfyUI, starting with Qwen3-VL image and image-batch inference."
-version = "0.1.0"
+version = "0.1.1"
 license = {text = "Apache-2.0"}
 requires-python = ">=3.10"
 dependencies = [
